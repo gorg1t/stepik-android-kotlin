@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- root получает отступы системных панелей (edge-to-edge), содержимое — во вложенном контейнере -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/screen_title"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:text="@string/screen_hint" />
+
+        <!-- Поле 3x3: id ячеек spinnerIJ, где I — строка, J — столбец (требование задания) -->
+        <TableLayout
+            android:id="@+id/tableLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp">
+
+            <TableRow>
+                <Spinner android:id="@+id/spinner11" style="@style/BoardCell" />
+                <Spinner android:id="@+id/spinner12" style="@style/BoardCell" />
+                <Spinner android:id="@+id/spinner13" style="@style/BoardCell" />
+            </TableRow>
+
+            <TableRow>
+                <Spinner android:id="@+id/spinner21" style="@style/BoardCell" />
+                <Spinner android:id="@+id/spinner22" style="@style/BoardCell" />
+                <Spinner android:id="@+id/spinner23" style="@style/BoardCell" />
+            </TableRow>
+
+            <TableRow>
+                <Spinner android:id="@+id/spinner31" style="@style/BoardCell" />
+                <Spinner android:id="@+id/spinner32" style="@style/BoardCell" />
+                <Spinner android:id="@+id/spinner33" style="@style/BoardCell" />
+            </TableRow>
+        </TableLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/status_caption" />
+
+        <!-- Статус партии: "", "X won", "0 won", "Draw" или "Invalid" -->
+        <TextView
+            android:id="@+id/status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:gravity="center"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/reset"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/reset" />
+    </LinearLayout>
+</ScrollView>

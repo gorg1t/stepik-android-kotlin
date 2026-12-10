@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Уведомления: переход по нажатию</string>
+    <string name="screen_title">Уведомление с переходом</string>
+    <string name="screen_hint">Нажмите кнопку, затем откройте шторку и нажмите на уведомление «Title» — откроется экран FinishActivity.</string>
+    <string name="send_notification">Отправить уведомление</string>
+    <string name="notification_text">Нажмите, чтобы открыть FinishActivity</string>
+    <string name="notification_sent">Уведомление отправлено</string>
+    <string name="permission_denied">Без разрешения уведомления не показываются</string>
+    <string name="notifications_disabled">Уведомления отключены в настройках приложения</string>
+    <string name="channel_name">События курса</string>
+    <string name="channel_description">Учебные уведомления из задания курса</string>
+    <!-- Текст проверяется тестом: должен быть ровно "Success" -->
+    <string name="result_success" translatable="false">Success</string>
+    <string name="finish_hint">Этот экран открыт по нажатию на уведомление.</string>
+</resources>

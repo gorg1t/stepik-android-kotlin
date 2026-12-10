@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Крестики-нолики: анализатор</string>
+    <string name="screen_title">Анализатор партии</string>
+    <string name="screen_hint">Расставьте X и 0 в клетках. Статус партии пересчитывается после каждого изменения.</string>
+    <string name="status_caption">Статус:</string>
+    <string name="reset">Очистить поле</string>
+    <string name="cell_description">Клетка: строка %1$d, столбец %2$d</string>
+</resources>

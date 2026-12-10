@@ -1,0 +1,12 @@
+<resources>
+    <style name="Theme.TicTacToe" parent="Theme.AppCompat.DayNight.NoActionBar" />
+
+    <!-- Одна клетка поля 3x3 -->
+    <style name="BoardCell">
+        <item name="android:layout_width">88dp</item>
+        <item name="android:layout_height">88dp</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:background">@drawable/cell_background</item>
+        <item name="android:spinnerMode">dropdown</item>
+    </style>
+</resources>
