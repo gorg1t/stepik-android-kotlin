@@ -4,7 +4,7 @@
 |---|---|
 | Курс | [Разработка Android-приложений на Kotlin](https://stepik.org/course/4792) |
 | Платформа | Stepik |
-| Сертификат | [stepik.org/cert/3423937](https://stepik.org/cert/3423937), результат 100 %, «с отличием», 10.12.2026 |
+| Сертификат | [docs/stepik-certificate-4792.pdf](docs/stepik-certificate-4792.pdf), результат 100 %, «с отличием», 10.12.2026 |
 | Прогресс | [docs/screenshots/progress.png](docs/screenshots/progress.png) |
 
 ## Что в репозитории
